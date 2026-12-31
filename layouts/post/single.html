@@ -1,8 +1,8 @@
 {{ define "main" }}
 <div class="card mb-2 perma">
-  <div class="card-body">
+  <div class="card-body h-entry">
     {{ if .Title }}
-    <h1 class="card-title">{{ .Title }}</h1>
+    <h1 class="card-title p-name">{{ .Title }}</h1>
     {{ end }}
     <div class="mb-4">
       <p class="post-meta mb-2">
@@ -69,7 +69,7 @@
       {{ end }}
       {{ end }}
     </div>
-    <div class="single-post-content" id="my-gallery">
+    <div class="single-post-content e-content" id="my-gallery">
       {{ .Content }}
     </div>
     
