@@ -61,7 +61,7 @@
         {{ $fullimg = true }}
     {{ end }}
   {{ end }}
-  <div class="card {{ range .Params.categories }}{{ . }}{{ end }} mb-5">
+  <div class="card {{ range .Params.categories }}{{ . }}{{ end }} mb-5 h-entry">
     {{ if .Params.images }}
     <div class="post-image" {{ if not $fullimg }} style="max-height: 250px; overflow: hidden;" {{ end }}>
       <img src="{{ index .Params.images 0 }}" class="card-img-top w-100" alt="...">
